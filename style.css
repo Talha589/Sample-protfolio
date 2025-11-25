@@ -1,0 +1,327 @@
+@import url('https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap');
+:root {
+          --body-font: "Mona Sans", Arial, Helvetica, sans-serif;
+}
+body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 50%, #80deea 100%);
+      min-height: 100vh;
+}
+header{
+      width: 100%;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+}
+
+.h1{
+    font-family: "Science Gothic", Arial, Helvetica, sans-serif;
+      margin: left ;
+      font-size: 28px;
+      position: relative;
+      left: 12px;
+     
+}
+/*header img{
+      width: 350px;
+      height: auto;
+      cursor: pointer;
+} */
+
+nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      align-content: flex-start;
+
+}
+nav button a{
+      color: white;
+      text-decoration: none;
+      font-family: var(--body-font);
+
+}
+nav button {
+      padding: 14px 38px;
+      font-size: 15px;
+      font-weight: 500;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      background-color: rgb(0, 0, 0);
+      transition:  all 0.3s ease;
+      margin-top:5px;
+      margin-right:60px;
+      color: rgb(0, 0, 0);
+      font-family: var(--body-font);
+    }
+.github-btn {
+      background-color:rgb(0, 0, 0) ;
+      color: rgb(255, 0, 0);
+      margin-right: 20px;
+
+
+}
+.github-btn:hover{
+      background-color: rgb(255, 255, 255);
+      color: rgb(0, 0, 0);
+      transform:translate(-5px);
+          box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+
+}
+.github-btn:hover a{
+      color: black;
+}
+.linkedin-btn{
+      background-color: #0072B1;
+      color: white;
+}
+.linkedin-btn:hover {
+      background-color: #ffffff;
+      transform: translate(-5px);
+      box-shadow: 0 6px 20px rgba(0, 119, 181,0.4);
+}
+.linkedin-btn:hover a {
+      color: #0072B1;
+}
+
+.h2{
+     position: relative;
+      left: 100px;
+      top: 160px;
+      font-size: xx-large; 
+}
+.para{
+      position: relative;
+      left: 100px;
+      top: 160px;
+      height: 400px;
+      width: 800px;
+      font-size: large;
+}
+
+
+.img {
+    text-align: right;     
+    margin-top: -350px;
+    padding-right: 100px;  
+    
+}
+
+.img img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.img img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 166, 255, 0.6);
+    filter: brightness(1.1);
+}
+.h3{
+      text-align: center;
+}
+.skills{
+      position: absolute;
+      left: 50%;
+      top:50%;
+      height: 400px;
+      width: 600px;
+      
+
+}
+/*  Table */
+@media screen and (max-width: 1024px) {
+      header {
+            padding: 15px 30px;
+      }
+
+      .h1 {
+            font-size: 24px;
+            left: 0;
+      }
+
+      nav button {
+            padding: 12px 30px;
+            font-size: 14px;
+            margin-right: 120px;
+      }
+
+      .h2 {
+            left: 50px;
+            top: 100px;
+            font-size: x-large;
+      }
+
+      .para {
+            left: 50px;
+            top: 100px;
+            width: 600px;
+            max-width: calc(100% - 100px);
+            font-size: medium;
+      }
+
+.img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      text-align: center;  
+      margin-top: -150px;
+      padding-right: 0;    
+      padding-left: 0;
+}
+
+.img img {
+      width: 500px;
+      height: 500px;
+}
+
+  .pos {
+            margin-top: 150px;
+            padding: 30px 50px;
+            text-align: center;       
+      }
+
+      .pos p {
+            text-align: center;        
+            max-width: 700px;          
+            margin: 0 auto;          
+      }
+
+      .h3 {
+            font-size: 1.8em;
+            text-align: center;        
+      }
+}
+
+/* Mobile */
+/* ========== SMALL MOBILE - 480px (320px - 480px) ========== */
+@media screen and (max-width: 480px) {
+      body {
+            font-size: 14px;
+      }
+
+      header {
+            flex-direction: column;
+            padding: 10px 15px;
+            gap: 12px;
+      }
+
+      .h1 {
+            font-size: 18px;
+            left: 0;                      /* ✅ center */
+            text-align: center;           /* ✅ center */
+            margin: 0;
+      }
+
+ nav {
+            display: flex;
+            flex-direction: column;    /* ✅ vertical layout */
+            justify-content: center;
+            align-items: center;
+            gap: 10px;                 /* ✅ buttons এর মধ্যে space */
+            width: 100%;
+      }
+
+      nav button {
+            width: 100%;               /* ✅ full width */
+            max-width: 350px;          /* ✅ maximum width */
+            padding: 12px 20px;        /* ✅ ছোট padding */
+            font-size: 14px;           /* ✅ ছোট font */
+            font-weight: 500;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            margin: 0;                 /* ✅ margin remove */
+            font-family: var(--body-font);
+      }
+
+      nav button a {
+            color: white;
+            text-decoration: none;
+            font-family: var(--body-font);
+            display: block;            
+      }
+
+  
+  
+      
+      .h2 {
+            left: 0;                      /* ✅ center */
+            top: 15px;
+            font-size: medium;
+            text-align: center;           /* ✅ center */
+            margin: 20px 0 10px 0;
+      }
+
+      .para {
+            position: static;
+            width: calc(100% - 30px);
+            max-width: 100%;
+            margin: 15px auto;            /* ✅ auto দিয়ে center */
+            padding: 0;
+            font-size: small;
+            height: auto;
+            text-align: center;           /* ✅ center */
+      }
+
+      .para p {
+            text-align: center;           /* ✅ center */
+            line-height: 1.5;
+            margin: 0;
+      }
+
+      .img {
+            display: flex;
+            justify-content: center;      /* ✅ center */
+            align-items: center;
+            text-align: center;
+            margin-top: 55px;
+            padding: 0;
+      }
+
+      .img img {
+            width: 150px;
+            height: 150px;
+      }
+
+      .pos {
+            margin-top: 30px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;          /* ✅ center */
+            text-align: center;           /* ✅ center */
+      }
+
+      .h3 {
+            font-size: 1.3em;
+            text-align: center;           /* ✅ center */
+            margin-bottom: 12px;
+      }
+
+      .pos p {
+            font-size: 0.9em;
+            text-align: center;           /* ✅ center */
+            line-height: 1.5;
+            max-width: 100%;
+            margin: 0 auto;               /* ✅ center */
+      }
+
+      .skills {
+            position: static;
+            left: auto;
+            top: auto;
+            width: 100%;
+            height: auto;
+      }
